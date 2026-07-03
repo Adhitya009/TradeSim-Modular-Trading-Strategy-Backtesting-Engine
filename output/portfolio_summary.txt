@@ -1,0 +1,12 @@
+=== Portfolio Summary ===
+
+Symbol          : AAPL
+Last Date       : 2020-05-15
+Initial Cash    : $100000.00
+Final Cash      : $105.60
+Shares Held     : 348
+Avg Cost Basis  : $287.05
+Unrealized P&L  : $10662.72
+Realized P&L    : $0.00
+Total Equity    : $110661.72
+Total Trades    : 1

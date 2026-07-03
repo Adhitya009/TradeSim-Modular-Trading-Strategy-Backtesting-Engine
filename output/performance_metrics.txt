@@ -1,0 +1,14 @@
+=== Performance Metrics ===
+
+Total Return          : 10.6617%
+CAGR                  : 31.2050%
+Maximum Drawdown      : -4.8477%
+Sharpe Ratio          : 2.1395
+Number of Trades      : 1
+Winning Trades        : 0
+Losing Trades         : 0
+Win Rate              : 0.0000%
+Largest Gain          : $0.00
+Largest Loss          : $0.00
+Average Gain          : $0.00
+Average Loss          : $0.00
